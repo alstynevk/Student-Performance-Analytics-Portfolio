@@ -1,0 +1,201 @@
+﻿student_id,full_name,email,course,year,marks,attendance_pct,city,enrolled_on
+STU-00001,Henry Lopez,leila.thompson3@mail.test,BSc Data Science,3,37,74,Singapore,2022-01-31
+STU-00002,Olivia Ivanov,zara.dubois90@demo.org,B.Tech Computer Science,1,82,89,Melbourne,2024-11-21
+STU-00003,Kenji Singh,grace.wright66@acme.io,BSc Data Science,4,47,72,Cape Town,2023-07-21
+STU-00004,Felix Dubois,mateo.walker90@mail.test,BSc Data Science,1,92,97,Toronto,2025-08-05
+STU-00005,Nora Martin,kenji.wilson97@mail.test,MCA,4,53,84,Stockholm,2023-06-02
+STU-00006,Hugo Gupta,sanjay.wilson47@example.com,BA Economics,2,41,86,San Francisco,2022-05-02
+STU-00007,Liam Zhang,takumi.ivanov49@sample.net,BSc Data Science,4,66,96,San Francisco,2024-12-26
+STU-00008,Arjun Young,chen.rossi13@sample.net,BBA,3,72,63,São Paulo,2023-02-02
+STU-00009,Ingrid Patel,zara.young61@demo.org,B.Tech Computer Science,4,44,65,New York,2024-09-09
+STU-00010,Chloe Anderson,nora.nakamura15@acme.io,BBA,4,37,82,Cape Town,2024-05-16
+STU-00011,Anya Tanaka,tara.williams77@mail.test,MCA,1,66,91,Madrid,2025-02-05
+STU-00012,Zara Hansen,aarav.costa84@mail.test,B.Tech Computer Science,2,59,92,Austin,2023-05-15
+STU-00013,Noah Tanaka,hana.nakamura87@sample.net,BBA,2,82,82,Cape Town,2022-01-31
+STU-00014,Sanjay Young,hana.davis56@example.com,MBA,1,81,94,San Francisco,2024-06-22
+STU-00015,Anya Smith,daniel.taylor53@sample.net,BBA,1,77,58,Chicago,2021-12-25
+STU-00016,Nora Nakamura,grace.perez56@sample.net,BBA,1,89,78,Bengaluru,2024-11-30
+STU-00017,Hugo Tanaka,isabella.dubois24@mail.test,BA Economics,2,91,57,San Francisco,2025-02-05
+STU-00018,Henry Hansen,lucas.walker92@sample.net,MBA,4,79,97,Amsterdam,2023-05-31
+STU-00019,Chloe Kim,rahul.gupta88@sample.net,MCA,3,68,88,Munich,2025-08-08
+STU-00020,Jack Nguyen,noah.dubois82@demo.org,BSc Data Science,1,65,89,Sydney,2025-06-17
+STU-00021,Maria Miller,yuki.nakamura35@demo.org,B.Tech Computer Science,3,94,75,Rome,2024-05-25
+STU-00022,Sophie Rossi,jack.zhang92@sample.net,MBA,2,76,58,Melbourne,2023-08-24
+STU-00023,Layla Singh,amelia.walker31@mail.test,MCA,1,92,79,Manchester,2021-12-15
+STU-00024,Takumi Rossi,ethan.silva16@demo.org,BBA,4,83,81,Delhi,2023-06-25
+STU-00025,Liam Gupta,rahul.nguyen48@acme.io,B.Tech Computer Science,4,100,78,Chicago,2023-09-14
+STU-00026,Mateo Garcia,arjun.novak94@sample.net,B.Tech Computer Science,3,53,66,Munich,2024-07-14
+STU-00027,Olivia Ivanov,ethan.reddy86@example.com,BA Economics,1,38,86,Manchester,2025-07-21
+STU-00028,Takumi Wright,chen.white8@sample.net,B.Tech Computer Science,2,55,61,Berlin,2024-08-16
+STU-00029,Tara Walker,jasmine.ivanov83@acme.io,BSc Data Science,1,62,90,Dubai,2022-09-27
+STU-00030,Mia Wang,kenji.wang10@acme.io,BBA,4,58,56,Amsterdam,2025-02-12
+STU-00031,Nora Brown,henry.davis48@acme.io,B.Tech Computer Science,2,75,68,São Paulo,2024-12-31
+STU-00032,Diego Jackson,felix.singh52@mail.test,MCA,3,83,88,Munich,2023-12-21
+STU-00033,Kenji Hansen,emma.meyer57@demo.org,B.Tech Computer Science,4,46,64,Stockholm,2021-06-23
+STU-00034,Arjun Anderson,ethan.ivanov93@sample.net,BSc Data Science,3,58,63,Vancouver,2024-09-17
+STU-00035,Layla Ivanov,nora.hansen91@sample.net,BA Economics,1,42,64,Munich,2024-10-14
+STU-00036,Ingrid Smith,mateo.perez64@demo.org,MBA,4,79,81,Munich,2022-03-09
+STU-00037,Tara Okafor,jack.ali67@mail.test,MCA,1,95,59,Seoul,2023-07-05
+STU-00038,Liam Tanaka,sofia.wright6@acme.io,B.Tech Computer Science,4,52,87,San Francisco,2024-04-08
+STU-00039,Mia Santos,anya.wright7@demo.org,BA Economics,1,39,62,Madrid,2023-08-24
+STU-00040,Layla Bennett,hugo.rossi27@example.com,B.Com,3,41,91,Mumbai,2025-01-08
+STU-00041,Rahul Wilson,diego.taylor4@demo.org,MCA,3,96,58,Seattle,2023-06-19
+STU-00042,Diego Murphy,sanjay.walker42@mail.test,B.Tech Computer Science,3,83,90,Zurich,2023-12-31
+STU-00043,Aarav Wilson,anika.lopez25@mail.test,BSc Data Science,4,48,68,Dubai,2023-01-24
+STU-00044,Ingrid Gupta,ivan.williams33@example.com,BBA,2,47,65,Seattle,2022-11-30
+STU-00045,Ingrid Santos,carlos.silva39@acme.io,MCA,3,84,80,Sydney,2023-12-17
+STU-00046,Arjun White,sanjay.santos53@example.com,B.Tech Computer Science,2,36,74,Seattle,2023-11-26
+STU-00047,Emma Larsen,mateo.lopez46@example.com,BSc Data Science,2,75,70,Melbourne,2025-03-28
+STU-00048,Elena Miller,anika.lee85@demo.org,MCA,4,75,68,San Francisco,2022-10-20
+STU-00049,Leila Davis,chloe.larsen9@demo.org,BSc Data Science,2,67,59,Tokyo,2022-04-14
+STU-00050,Chloe Wright,marcus.sharma95@acme.io,MCA,3,54,66,Seattle,2023-06-11
+STU-00051,Ada Smith,anya.chen33@sample.net,BBA,3,36,64,Paris,2022-06-03
+STU-00052,Omar Costa,nora.walker29@mail.test,BSc Data Science,3,79,65,London,2021-07-30
+STU-00053,Layla Taylor,hugo.nguyen98@example.com,BA Economics,2,40,80,Dubai,2023-09-05
+STU-00054,Jack Costa,takumi.murphy46@acme.io,BA Economics,1,88,82,Berlin,2024-11-08
+STU-00055,Mateo Novak,anika.chen3@sample.net,BBA,4,75,82,Mumbai,2023-10-29
+STU-00056,Victor Clark,leila.martin10@example.com,BSc Data Science,2,87,92,Zurich,2022-10-24
+STU-00057,Maria Taylor,henry.ali89@mail.test,BBA,3,40,70,Toronto,2022-11-05
+STU-00058,Hugo Lee,victor.martin35@sample.net,MBA,4,40,57,Paris,2025-04-15
+STU-00059,Anika Murphy,jasmine.lopez43@sample.net,BSc Data Science,4,78,97,Berlin,2021-12-17
+STU-00060,Victor Bennett,aarav.singh25@demo.org,MCA,2,42,60,Dublin,2024-02-27
+STU-00061,Rahul Dubois,takumi.patel64@mail.test,BA Economics,4,58,70,Stockholm,2023-05-09
+STU-00062,Isabella Murphy,amelia.okafor74@acme.io,BSc Data Science,4,72,88,Toronto,2021-09-13
+STU-00063,Mateo Sharma,jack.smith29@example.com,BSc Data Science,2,80,55,Munich,2025-03-12
+STU-00064,Arjun Wang,mia.perez21@mail.test,BBA,2,37,93,Amsterdam,2025-05-02
+STU-00065,Benjamin Dubois,chloe.nguyen23@demo.org,BA Economics,1,49,62,Stockholm,2024-07-24
+STU-00066,Sofia Perez,ivan.chen68@mail.test,B.Tech Computer Science,2,48,98,Toronto,2021-10-31
+STU-00067,Ada Ivanov,mia.johnson86@acme.io,B.Tech Computer Science,2,37,64,Mexico City,2022-01-11
+STU-00068,Nora Singh,diego.walker94@example.com,MBA,1,83,73,Delhi,2024-12-27
+STU-00069,Amelia Lopez,lucas.novak21@example.com,BSc Data Science,2,66,100,Madrid,2023-11-15
+STU-00070,Kenji Zhang,olivia.thompson70@example.com,MCA,1,37,96,Rome,2022-09-09
+STU-00071,Felix Ivanov,noah.ivanov43@demo.org,B.Tech Computer Science,3,88,69,Delhi,2023-03-14
+STU-00072,Arjun Lopez,layla.kim32@demo.org,B.Tech Computer Science,4,98,75,San Francisco,2023-10-13
+STU-00073,Olivia Taylor,chen.santos26@sample.net,B.Tech Computer Science,3,89,60,Dubai,2025-01-05
+STU-00074,Victor Smith,omar.patel58@demo.org,B.Tech Computer Science,3,40,55,Tokyo,2025-04-28
+STU-00075,Elena Garcia,chloe.taylor12@demo.org,MCA,2,48,83,Chicago,2022-05-12
+STU-00076,Aarav Jackson,sanjay.brown97@demo.org,BSc Data Science,2,76,74,Paris,2023-03-09
+STU-00077,Amelia Thompson,ivan.silva80@sample.net,B.Com,1,86,59,Madrid,2022-01-11
+STU-00078,Ivan Novak,layla.okafor6@sample.net,BA Economics,4,47,77,Melbourne,2022-06-18
+STU-00079,Hugo Nakamura,henry.silva55@demo.org,MCA,4,47,57,Sydney,2022-05-07
+STU-00080,Felix Singh,sophie.garcia31@acme.io,BSc Data Science,2,68,61,Paris,2023-11-09
+STU-00081,Anya Dubois,priya.brown14@demo.org,B.Com,4,67,96,Manchester,2023-04-11
+STU-00082,Ivan Reddy,fatima.wilson54@demo.org,MCA,4,73,99,Amsterdam,2022-03-20
+STU-00083,Zara Nakamura,hana.reddy54@sample.net,MBA,4,74,74,Berlin,2022-02-05
+STU-00084,Zara Ali,kenji.chen30@acme.io,BBA,1,51,71,Paris,2024-11-13
+STU-00085,Lucas Patel,sofia.wilson93@example.com,B.Tech Computer Science,1,97,78,Austin,2021-12-24
+STU-00086,Elena Ali,jack.brown98@example.com,B.Tech Computer Science,3,91,75,Vancouver,2025-03-02
+STU-00087,Yuki Garcia,nora.nakamura17@demo.org,BA Economics,2,67,81,London,2024-06-21
+STU-00088,Aarav Fernandez,fatima.martin86@acme.io,BBA,3,49,86,Berlin,2024-06-17
+STU-00089,Rahul Kim,nora.wang65@acme.io,BBA,4,89,87,New York,2022-04-11
+STU-00090,Priya Wilson,takumi.schmidt80@sample.net,B.Tech Computer Science,2,87,96,Amsterdam,2023-11-14
+STU-00091,Elena Lopez,lucas.zhang77@sample.net,MBA,4,36,67,Seoul,2023-12-10
+STU-00092,Grace Ali,takumi.perez1@acme.io,BSc Data Science,2,95,55,Bengaluru,2022-11-10
+STU-00093,Marcus Kim,takumi.silva74@mail.test,BSc Data Science,4,87,83,Mexico City,2023-02-27
+STU-00094,Amelia Murphy,henry.anderson37@example.com,MCA,3,84,61,Seoul,2023-08-12
+STU-00095,Chen Walker,aarav.clark22@example.com,B.Tech Computer Science,1,68,91,Austin,2024-04-01
+STU-00096,Anika Young,hugo.ali2@mail.test,B.Tech Computer Science,1,88,75,Tokyo,2025-08-01
+STU-00097,Sophie Costa,zara.zhang3@demo.org,B.Com,4,87,84,Zurich,2021-07-24
+STU-00098,Tara Davis,jack.fernandez51@demo.org,MCA,1,41,72,Manchester,2022-03-19
+STU-00099,Anika Okafor,rahul.patel26@sample.net,BSc Data Science,2,40,89,Cape Town,2023-12-29
+STU-00100,Amelia Wilson,aarav.lopez94@sample.net,BA Economics,2,48,77,Berlin,2025-01-12
+STU-00101,Diego Novak,nora.okafor11@demo.org,MCA,3,38,90,Melbourne,2025-07-24
+STU-00102,Kenji Tanaka,anika.young21@example.com,MBA,1,69,99,Austin,2023-03-14
+STU-00103,Rahul Martin,hana.wang84@mail.test,MBA,1,66,63,São Paulo,2025-07-19
+STU-00104,Zara Clark,jasmine.nguyen96@acme.io,B.Com,3,38,89,Seattle,2025-03-15
+STU-00105,Ethan Johnson,maria.davis45@example.com,BSc Data Science,4,93,80,Toronto,2024-12-20
+STU-00106,Arjun Wilson,hugo.schmidt51@mail.test,B.Tech Computer Science,4,93,75,Berlin,2022-07-16
+STU-00107,Henry Singh,arjun.bennett72@demo.org,MCA,3,39,80,São Paulo,2021-11-09
+STU-00108,Anika Young,felix.fernandez21@acme.io,B.Com,1,38,84,Seattle,2025-06-15
+STU-00109,Leila Costa,amelia.miller67@acme.io,B.Tech Computer Science,1,60,61,Singapore,2024-07-11
+STU-00110,Hugo Costa,sophie.rossi94@example.com,BA Economics,1,48,60,Berlin,2023-04-09
+STU-00111,Aarav Ali,grace.gupta51@sample.net,B.Com,1,85,95,Melbourne,2024-11-30
+STU-00112,Ethan Reddy,jasmine.kapoor10@sample.net,BSc Data Science,2,91,60,Delhi,2024-08-02
+STU-00113,Layla Tanaka,victor.wang12@demo.org,B.Tech Computer Science,2,55,80,Tokyo,2022-06-22
+STU-00114,Rahul Sharma,fatima.okafor60@example.com,B.Com,1,95,63,Manchester,2021-09-07
+STU-00115,Jasmine Martin,takumi.murphy47@mail.test,BBA,2,99,58,London,2025-05-13
+STU-00116,Marcus Perez,amelia.ali49@example.com,BSc Data Science,2,35,56,Berlin,2023-08-28
+STU-00117,Yuki Nakamura,leila.taylor80@example.com,MCA,4,67,100,Dubai,2022-08-07
+STU-00118,Elena Kim,grace.wang68@acme.io,B.Tech Computer Science,2,59,79,London,2024-10-15
+STU-00119,Felix Kim,felix.taylor89@example.com,B.Com,4,37,93,Chicago,2023-12-20
+STU-00120,Diego Anderson,jack.rossi18@sample.net,B.Com,4,54,72,Manchester,2022-09-06
+STU-00121,Felix Zhang,mia.kapoor6@demo.org,MBA,1,81,57,Seattle,2024-12-01
+STU-00122,Daniel Silva,noah.kapoor1@acme.io,BA Economics,4,60,88,Chicago,2023-01-04
+STU-00123,Nora Kim,kenji.johnson28@sample.net,BSc Data Science,3,46,90,Rome,2024-02-16
+STU-00124,Sofia Silva,carlos.meyer17@demo.org,BA Economics,3,87,87,Toronto,2022-01-18
+STU-00125,Carlos Garcia,priya.wilson20@acme.io,BBA,2,70,60,Berlin,2024-04-30
+STU-00126,Hugo Zhang,nora.reddy23@demo.org,BA Economics,3,49,86,Bengaluru,2024-08-23
+STU-00127,Aarav Reddy,priya.patel86@sample.net,MBA,2,41,77,New York,2022-07-28
+STU-00128,Marcus Okafor,mia.meyer96@mail.test,BSc Data Science,4,68,89,Austin,2022-10-22
+STU-00129,Carlos Larsen,olivia.gupta51@acme.io,B.Tech Computer Science,2,93,62,Melbourne,2021-11-15
+STU-00130,Henry Martin,rahul.johnson44@mail.test,BA Economics,4,100,79,New York,2023-02-21
+STU-00131,Grace Garcia,liam.nguyen88@mail.test,BBA,2,51,73,Seoul,2022-05-19
+STU-00132,Diego Okafor,ada.dubois50@sample.net,B.Tech Computer Science,2,68,90,Paris,2025-05-17
+STU-00133,Alan Silva,chen.walker28@demo.org,MCA,1,79,57,São Paulo,2025-06-08
+STU-00134,Fatima Reddy,jack.wright60@acme.io,BBA,3,40,60,Munich,2021-12-27
+STU-00135,Ethan Santos,benjamin.singh94@example.com,B.Com,1,46,89,Paris,2024-10-18
+STU-00136,Anya Tanaka,layla.schmidt88@mail.test,B.Tech Computer Science,1,82,76,Chicago,2023-02-13
+STU-00137,Elena Larsen,hana.taylor92@demo.org,MCA,1,81,71,Amsterdam,2022-11-26
+STU-00138,Ethan Singh,mia.lee90@acme.io,BSc Data Science,4,94,94,Seoul,2022-05-17
+STU-00139,Ada White,chen.nguyen64@example.com,MBA,3,64,72,Zurich,2022-07-12
+STU-00140,Victor Miller,isabella.jackson51@sample.net,B.Tech Computer Science,3,89,68,Stockholm,2022-06-02
+STU-00141,Tara Thompson,zara.bennett25@sample.net,B.Com,4,70,82,Bengaluru,2021-10-27
+STU-00142,Lucas Murphy,layla.rossi36@demo.org,B.Com,1,97,89,Seattle,2021-06-22
+STU-00143,Ethan Meyer,lucas.jackson62@mail.test,BA Economics,4,75,88,Bengaluru,2025-03-19
+STU-00144,Sofia Davis,hana.smith46@demo.org,BBA,1,59,90,Seoul,2025-04-12
+STU-00145,Amelia Anderson,mateo.silva25@mail.test,BSc Data Science,3,78,95,New York,2023-01-23
+STU-00146,Mateo Garcia,carlos.murphy83@demo.org,MBA,4,75,88,Seattle,2021-11-17
+STU-00147,Noah Nakamura,hana.zhang91@mail.test,B.Tech Computer Science,3,55,75,Sydney,2022-02-08
+STU-00148,Noah Wang,zara.wang57@sample.net,BBA,4,88,57,Amsterdam,2023-05-15
+STU-00149,Yuki Brown,olivia.gupta14@example.com,B.Com,3,57,83,Manchester,2022-11-21
+STU-00150,Zara Hansen,elena.williams37@demo.org,MCA,2,72,86,Paris,2024-01-10
+STU-00151,Sanjay Walker,aarav.murphy26@example.com,MCA,2,62,87,Melbourne,2023-05-11
+STU-00152,Anika Jackson,ethan.bennett62@demo.org,BSc Data Science,4,77,73,Delhi,2023-08-12
+STU-00153,Henry Singh,marcus.white90@mail.test,BA Economics,4,85,76,Rome,2023-01-20
+STU-00154,Ingrid Garcia,grace.nguyen55@demo.org,BSc Data Science,4,47,89,Toronto,2024-12-23
+STU-00155,Alan Hansen,isabella.kapoor79@sample.net,BBA,1,76,76,Rome,2021-10-20
+STU-00156,Hugo Schmidt,maria.white47@sample.net,B.Com,4,96,78,Dublin,2023-02-01
+STU-00157,Nora Larsen,alan.clark12@demo.org,MBA,2,54,84,Manchester,2023-08-21
+STU-00158,Noah Davis,layla.smith34@sample.net,MCA,1,59,78,Seattle,2021-12-10
+STU-00159,Henry Murphy,jack.ivanov45@demo.org,BBA,1,79,89,Chicago,2022-08-07
+STU-00160,Felix Rossi,olivia.tanaka88@acme.io,BBA,4,36,77,Munich,2021-12-10
+STU-00161,Rahul Fernandez,sofia.davis55@demo.org,MCA,4,38,92,Seoul,2022-12-11
+STU-00162,Yuki Singh,jack.dubois88@sample.net,MBA,1,43,63,Dublin,2024-07-11
+STU-00163,Layla Rossi,yuki.walker38@mail.test,BBA,2,38,79,Manchester,2025-03-01
+STU-00164,Nora Costa,rahul.bennett8@mail.test,B.Tech Computer Science,4,85,80,Munich,2024-05-26
+STU-00165,Grace Thompson,maria.clark59@demo.org,B.Com,1,55,61,Amsterdam,2023-05-29
+STU-00166,Priya Martin,zara.nguyen98@sample.net,MBA,2,57,61,Sydney,2024-07-07
+STU-00167,Mia Santos,leila.lopez89@example.com,B.Tech Computer Science,2,58,98,Sydney,2024-12-03
+STU-00168,Lucas Young,grace.jackson1@mail.test,BBA,1,35,60,Vancouver,2022-11-14
+STU-00169,Leila Young,henry.davis65@mail.test,BA Economics,1,47,71,Dubai,2021-09-22
+STU-00170,Zara Ali,emma.chen47@mail.test,MCA,2,94,68,Mumbai,2024-11-26
+STU-00171,Jack White,maria.larsen11@demo.org,MBA,1,87,73,Manchester,2024-05-07
+STU-00172,Jasmine Jackson,victor.wright40@demo.org,BBA,4,68,58,Toronto,2024-03-22
+STU-00173,Kenji Gupta,hana.wright34@example.com,MBA,1,61,67,Dubai,2022-06-16
+STU-00174,Ivan Hansen,jasmine.murphy34@example.com,MBA,4,89,80,Berlin,2021-08-20
+STU-00175,Hana Kim,nora.dubois3@sample.net,MBA,3,83,57,Toronto,2023-07-28
+STU-00176,Nora Rossi,omar.lopez98@mail.test,MBA,2,51,78,Delhi,2023-12-21
+STU-00177,Amelia White,sanjay.williams18@example.com,BA Economics,3,51,98,Dublin,2024-08-28
+STU-00178,Chen Santos,olivia.smith60@acme.io,MBA,2,73,65,Austin,2024-02-08
+STU-00179,Felix Lee,noah.novak16@sample.net,MBA,3,65,92,London,2022-08-22
+STU-00180,Ivan Novak,omar.jackson1@mail.test,MCA,2,66,68,Mumbai,2023-09-28
+STU-00181,Amelia Young,sophie.brown74@example.com,B.Tech Computer Science,2,70,96,Dublin,2023-04-23
+STU-00182,Victor Singh,zara.jackson17@mail.test,B.Com,3,80,70,Bengaluru,2022-11-10
+STU-00183,Priya Zhang,daniel.martin3@example.com,BSc Data Science,1,86,90,London,2024-06-16
+STU-00184,Grace Wang,ethan.miller7@sample.net,B.Tech Computer Science,3,68,62,Manchester,2023-03-15
+STU-00185,Omar Costa,chloe.santos7@demo.org,B.Com,4,39,85,Cape Town,2024-10-23
+STU-00186,Noah Wilson,ingrid.ali20@mail.test,MCA,4,87,82,Stockholm,2025-02-24
+STU-00187,Emma Reddy,leila.lopez10@sample.net,B.Com,4,46,64,Zurich,2023-05-27
+STU-00188,Alan Nakamura,amelia.reddy68@mail.test,MBA,4,37,75,Tokyo,2022-05-23
+STU-00189,Grace Sharma,arjun.reddy54@demo.org,BSc Data Science,2,59,76,New York,2023-05-04
+STU-00190,Victor Davis,aarav.anderson68@example.com,BA Economics,1,67,60,Zurich,2025-02-16
+STU-00191,Tara Walker,amelia.santos27@example.com,B.Tech Computer Science,2,46,73,Zurich,2024-12-12
+STU-00192,Anya Tanaka,jasmine.novak64@mail.test,MCA,2,99,72,Vancouver,2023-01-03
+STU-00193,Amelia Patel,ada.fernandez97@mail.test,BBA,1,78,68,Austin,2022-06-06
+STU-00194,Layla Lopez,amelia.sharma75@demo.org,BSc Data Science,1,60,56,São Paulo,2023-02-22
+STU-00195,Marcus Lopez,marcus.williams5@acme.io,MCA,2,61,98,Melbourne,2023-07-10
+STU-00196,Alan Gupta,maria.novak31@example.com,B.Com,4,56,69,Seattle,2025-04-09
+STU-00197,Hugo Novak,mia.clark56@example.com,MCA,2,84,70,Manchester,2025-08-18
+STU-00198,Mateo Taylor,mia.singh29@demo.org,BBA,2,42,73,Vancouver,2023-11-19
+STU-00199,Maria Walker,sofia.costa46@mail.test,MBA,2,61,64,Tokyo,2021-07-26
+STU-00200,Mia Costa,priya.schmidt59@mail.test,MCA,3,40,56,Austin,2022-05-22

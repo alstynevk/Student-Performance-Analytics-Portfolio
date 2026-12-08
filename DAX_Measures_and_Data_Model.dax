@@ -1,0 +1,60 @@
+// ============================================================================
+// PROJECT: Student Academic Performance & Retention Analytics
+// FILE:    DAX_Measures_and_Data_Model.dax
+// MODEL:   Star Schema (Fact_Students -> Dim_Date, Dim_Course, Dim_City)
+// ============================================================================
+
+// --- 1. CORE KPI MEASURES ---
+Total Students = COUNTROWS(Fact_Students)
+
+Average Marks = AVERAGE(Fact_Students[marks])
+
+Median Marks = MEDIAN(Fact_Students[marks])
+
+Average Attendance % = DIVIDE(AVERAGE(Fact_Students[attendance_pct]), 100)
+
+Pass Rate % =
+DIVIDE(
+    CALCULATE(COUNTROWS(Fact_Students), Fact_Students[marks] >= 40),
+    [Total Students],
+    0
+)
+
+// --- 2. RISK SEGMENTATION MEASURES ---
+Critical Risk Students =
+CALCULATE(
+    COUNTROWS(Fact_Students),
+    Fact_Students[marks] < 50,
+    Fact_Students[attendance_pct] < 65
+)
+
+Critical Risk % = DIVIDE([Critical Risk Students], [Total Students], 0)
+
+Honors Students =
+CALCULATE(
+    COUNTROWS(Fact_Students),
+    Fact_Students[marks] >= 80,
+    Fact_Students[attendance_pct] >= 80
+)
+
+// --- 3. BENCHMARKING & VARIANCE ---
+Marks vs Institution Avg =
+[Average Marks] - CALCULATE([Average Marks], ALL(Fact_Students))
+
+Attendance vs 75% Target = [Average Attendance %] - 0.75
+
+// --- 4. DYNAMIC RANKING ---
+Course Performance Rank =
+RANKX(
+    ALL(Dim_Course[course]),
+    [Average Marks],
+    ,
+    DESC,
+    DENSE
+)
+
+// --- 5. TIME INTELLIGENCE (Requires Dim_Date marked as Date Table) ---
+Enrolled Students YoY % =
+VAR CurrentYr = [Total Students]
+VAR PrevYr    = CALCULATE([Total Students], SAMEPERIODLASTYEAR(Dim_Date[Date]))
+RETURN DIVIDE(CurrentYr - PrevYr, PrevYr, BLANK())
